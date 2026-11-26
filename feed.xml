@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Awesome Mac - Recent App Additions</title>
+    <link>https://jaywcjlove.github.io/awesome-mac</link>
+    <description>Recently added macOS apps tracked from awesome-mac.</description>
+    <language>en-US</language>
+    <lastBuildDate>Thu, 26 Nov 2026 13:17:09 GMT</lastBuildDate>
+    <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
+    <generator>build/feed.mjs</generator>
+    <item>
+      <title>NeatEditor</title>
+      <link>https://github.com/NeatMacApps/NeatEditor</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:NeatEditor</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Text Editors</category>
+      <description>Category: Reading and Writing Tools / Text Editors
+App: NeatEditor
+Description: Fast, native macOS plain-text editor for distraction-free writing.
+Open Source: https://github.com/NeatMacApps/NeatEditor
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Text Editors<br/>App: NeatEditor<br/>Description: Fast, native macOS plain-text editor for distraction-free writing.<br/>Open Source: https://github.com/NeatMacApps/NeatEditor<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Kantor</title>
+      <link>https://kantor.paparanai.id</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Kantor</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Office</category>
+      <description>Category: Reading and Writing Tools / Office
+App: Kantor
+Description: Native office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files.
+Website: https://kantor.paparanai.id
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Office<br/>App: Kantor<br/>Description: Native office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files.<br/>Website: https://kantor.paparanai.id<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Downright</title>
+      <link>https://downright.cc/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Downright</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Downright
+Description: Native, open-source Markdown reader and editor for ordinary files, with Quick Look previews, Finder thumbnails, and live reload when another app or agent changes the file.
+Website: https://downright.cc/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Downright<br/>Description: Native, open-source Markdown reader and editor for ordinary files, with Quick Look previews, Finder thumbnails, and live reload when another app or agent changes the file.<br/>Website: https://downright.cc/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Inkstone (砚台)</title>
+      <link>https://github.com/raistlinsha-plus/inkstone</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Inkstone (砚台)</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Inkstone (砚台)
+Description: Open-source Markdown workspace with a wiki built from selected notes and AI answers that cite original passages (source preview for Apple Silicon).
+Open Source: https://github.com/raistlinsha-plus/inkstone
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Inkstone (砚台)<br/>Description: Open-source Markdown workspace with a wiki built from selected notes and AI answers that cite original passages (source preview for Apple Silicon).<br/>Open Source: https://github.com/raistlinsha-plus/inkstone<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>MDViewer</title>
+      <link>https://mmmikael.github.io/mdviewer/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:MDViewer</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: MDViewer
+Description: Fast Markdown viewer with live reload, Quick Look previews, Mermaid, math and optional AI summaries with your own or a local model.
+Website: https://mmmikael.github.io/mdviewer/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: MDViewer<br/>Description: Fast Markdown viewer with live reload, Quick Look previews, Mermaid, math and optional AI summaries with your own or a local model.<br/>Website: https://mmmikael.github.io/mdviewer/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Quill</title>
+      <link>https://quill.hridya.tech</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Quill</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Quill
+Description: Markdown editor where Claude Code, Codex or Cursor edits your draft in place, and you keep or revert each change.
+Website: https://quill.hridya.tech
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Quill<br/>Description: Markdown editor where Claude Code, Codex or Cursor edits your draft in place, and you keep or revert each change.<br/>Website: https://quill.hridya.tech<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Splat</title>
+      <link>https://github.com/sventmueller/splat</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Splat</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Splat
+Description: Native macOS Markdown editor in Rust where both the source and the live preview are editable.
+Open Source: https://github.com/sventmueller/splat
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Splat<br/>Description: Native macOS Markdown editor in Rust where both the source and the live preview are editable.<br/>Open Source: https://github.com/sventmueller/splat<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Textus</title>
+      <link>https://textus.catvinci.com</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Textus</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Textus
+Description: WYSIWYG Markdown editor with math, tables, Mermaid and an optional AI writing assistant that works with cloud or local models.
+Website: https://textus.catvinci.com
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Textus<br/>Description: WYSIWYG Markdown editor with math, tables, Mermaid and an optional AI writing assistant that works with cloud or local models.<br/>Website: https://textus.catvinci.com<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Typeset</title>
+      <link>https://typeset.md</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Typeset</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Typeset
+Description: Native macOS Markdown reader that live-reloads as files change, with Finder Quick Look.
+Website: https://typeset.md
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Markdown Tools [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Typeset<br/>Description: Native macOS Markdown reader that live-reloads as files change, with Finder Quick Look.<br/>Website: https://typeset.md<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>EdgeEver</title>
+      <link>https://edgeever.org/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:EdgeEver</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: EdgeEver
+Description: Open-source note-taking and knowledge workspace with self-hosting, multi-device sync, and MCP integration.
+Website: https://edgeever.org/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: EdgeEver<br/>Description: Open-source note-taking and knowledge workspace with self-hosting, multi-device sync, and MCP integration.<br/>Website: https://edgeever.org/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Knovum</title>
+      <link>https://github.com/madebyzan/knovum</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Knovum</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: Knovum
+Description: Local-first 2D spatial AI knowledge space with embedded LanceDB vector search, infinite canvas, and on-device Whisper transcription.
+Open Source: https://github.com/madebyzan/knovum
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: Knovum<br/>Description: Local-first 2D spatial AI knowledge space with embedded LanceDB vector search, infinite canvas, and on-device Whisper transcription.<br/>Open Source: https://github.com/madebyzan/knovum<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Koru</title>
+      <link>https://www.koru.do/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Koru</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: Koru
+Description: Offline-first, open-source workspace for notes and docs with end-to-end encrypted device-to-device sync, built in Rust.
+Website: https://www.koru.do/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: Koru<br/>Description: Offline-first, open-source workspace for notes and docs with end-to-end encrypted device-to-device sync, built in Rust.<br/>Website: https://www.koru.do/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>LawPulse</title>
+      <link>https://lttxzmj.github.io/lawpulse-site/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:LawPulse</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: LawPulse
+Description: Local-first legal research tool for Chinese lawyers: offline statute library with per-article notes; all data stays on your Mac.
+Website: https://lttxzmj.github.io/lawpulse-site/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: LawPulse<br/>Description: Local-first legal research tool for Chinese lawyers: offline statute library with per-article notes; all data stays on your Mac.<br/>Website: https://lttxzmj.github.io/lawpulse-site/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Noteriv</title>
+      <link>https://www.noteriv.com/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Noteriv</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: Noteriv
+Description: Open-source Markdown note-taking app with wiki-links, graph view, plugins, Git/WebDAV sync and a built-in MCP server for AI assistants.
+Website: https://www.noteriv.com/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: Noteriv<br/>Description: Open-source Markdown note-taking app with wiki-links, graph view, plugins, Git/WebDAV sync and a built-in MCP server for AI assistants.<br/>Website: https://www.noteriv.com/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Pinto Notes</title>
+      <link>https://pintonotes.com/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Pinto Notes</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: Pinto Notes
+Description: Open-source notes app that ChatGPT, Claude and other AI assistants can search and edit over MCP, with each AI edit highlighted and undoable.
+Website: https://pintonotes.com/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: Pinto Notes<br/>Description: Open-source notes app that ChatGPT, Claude and other AI assistants can search and edit over MCP, with each AI edit highlighted and undoable.<br/>Website: https://pintonotes.com/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Drifting</title>
+      <link>https://drifting.cc/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Drifting</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Writing</category>
+      <description>Category: Reading and Writing Tools / Writing
+App: Drifting
+Description: Open-source, local-first novel writing app with chapters, outline, characters and storylines, and an AI agent that can read and edit the whole project.
+Website: https://drifting.cc/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Writing<br/>App: Drifting<br/>Description: Open-source, local-first novel writing app with chapters, outline, characters and storylines, and an AI agent that can read and edit the whole project.<br/>Website: https://drifting.cc/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Meboki</title>
+      <link>https://meboki.com</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Meboki</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Writing</category>
+      <description>Category: Reading and Writing Tools / Writing
+App: Meboki
+Description: Open-source grammar checker that runs a local model on your Mac and fixes text in any app.
+Website: https://meboki.com
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Writing<br/>App: Meboki<br/>Description: Open-source grammar checker that runs a local model on your Mac and fixes text in any app.<br/>Website: https://meboki.com<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Rewrite</title>
+      <link>https://samratduttaofficial.github.io/Rewrite/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Rewrite</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Writing</category>
+      <description>Category: Reading and Writing Tools / Writing
+App: Rewrite
+Description: Rewrite text, fix grammar, and edit Word, LaTeX and PDF files.
+Website: https://samratduttaofficial.github.io/Rewrite/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Writing<br/>App: Rewrite<br/>Description: Rewrite text, fix grammar, and edit Word, LaTeX and PDF files.<br/>Website: https://samratduttaofficial.github.io/Rewrite/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Comic Commander</title>
+      <link>https://krocon.de/products/comiccommander/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Comic Commander</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Ebooks</category>
+      <description>Category: Reading and Writing Tools / Ebooks
+App: Comic Commander
+Description: Comic library browser and reader for CBZ, CBR, CB7, CBT, and PDF files.
+Website: https://krocon.de/products/comiccommander/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Ebooks<br/>App: Comic Commander<br/>Description: Comic library browser and reader for CBZ, CBR, CB7, CBT, and PDF files.<br/>Website: https://krocon.de/products/comiccommander/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>HistCite Mac</title>
+      <link>https://github.com/yangnim21029/histcite-mac</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:HistCite Mac</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Others</category>
+      <description>Category: Reading and Writing Tools / Others
+App: HistCite Mac
+Description: Open-source bibliometric analysis and citation network visualization for Web of Science exports.
+Open Source: https://github.com/yangnim21029/histcite-mac
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Others<br/>App: HistCite Mac<br/>Description: Open-source bibliometric analysis and citation network visualization for Web of Science exports.<br/>Open Source: https://github.com/yangnim21029/histcite-mac<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Saywing</title>
+      <link>https://www.christopherboebel.com/en/saywing</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Saywing</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Others</category>
+      <description>Category: Reading and Writing Tools / Others
+App: Saywing
+Description: Open-source tool that reads selected screen regions aloud using local OCR and neural speech, with offline English and German dictation.
+Website: https://www.christopherboebel.com/en/saywing
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Others<br/>App: Saywing<br/>Description: Open-source tool that reads selected screen regions aloud using local OCR and neural speech, with offline English and German dictation.<br/>Website: https://www.christopherboebel.com/en/saywing<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>SoloPDF</title>
+      <link>https://solopdf.doaipm.com</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:SoloPDF</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Reading and Writing Tools / Others</category>
+      <description>Category: Reading and Writing Tools / Others
+App: SoloPDF
+Description: Local-first PDF reader and 20-tool offline document suite where highlights become plain Markdown notes, with on-device OCR, visual blink diff, and a 56-tool MCP server.
+Website: https://solopdf.doaipm.com
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Others<br/>App: SoloPDF<br/>Description: Local-first PDF reader and 20-tool offline document suite where highlights become plain Markdown notes, with on-device OCR, visual blink diff, and a 56-tool MCP server.<br/>Website: https://solopdf.doaipm.com<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Alook</title>
+      <link>https://alook.ai/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Alook</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Alook
+Description: Open-source, local-first group chat where people and coding agents such as Claude Code and Codex work together in shared rooms.
+Website: https://alook.ai/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Alook<br/>Description: Open-source, local-first group chat where people and coding agents such as Claude Code and Codex work together in shared rooms.<br/>Website: https://alook.ai/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Coincide</title>
+      <link>https://coincide.dev</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Coincide</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Coincide
+Description: Open-source native workspace for coding agents (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), where one thread can switch agents mid-conversation.
+Website: https://coincide.dev
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Coincide<br/>Description: Open-source native workspace for coding agents (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), where one thread can switch agents mid-conversation.<br/>Website: https://coincide.dev<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Friday</title>
+      <link>https://www.tryfridaywork.com</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Friday</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Friday
+Description: Free, open-source app that runs Claude Code, Codex, Cursor and other coding agents as one team, with a shared task board, a git worktree per agent, diff review with line notes, and a hand-off when one hits its usage limit.
+Website: https://www.tryfridaywork.com
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Friday<br/>Description: Free, open-source app that runs Claude Code, Codex, Cursor and other coding agents as one team, with a shared task board, a git worktree per agent, diff review with line notes, and a hand-off when one hits its usage limit.<br/>Website: https://www.tryfridaywork.com<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Sikemux</title>
+      <link>https://sikemux.com</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Sikemux</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Sikemux
+Description: Open-source native workspace for coding agents (Claude Code, Codex, OpenCode, Pi), with terminals, Git, an editor and browser tabs beside each chat.
+Website: https://sikemux.com
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Sikemux<br/>Description: Open-source native workspace for coding agents (Claude Code, Codex, OpenCode, Pi), with terminals, Git, an editor and browser tabs beside each chat.<br/>Website: https://sikemux.com<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Threadlines</title>
+      <link>https://www.threadlines.dev</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Threadlines</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Threadlines
+Description: Open-source desktop app for coding agents (Claude Code, Codex, OpenCode, Cursor), where several agents can share one thread and each thread gets its own git worktree.
+Website: https://www.threadlines.dev
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Threadlines<br/>Description: Open-source desktop app for coding agents (Claude Code, Codex, OpenCode, Cursor), where several agents can share one thread and each thread gets its own git worktree.<br/>Website: https://www.threadlines.dev<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Traycer</title>
+      <link>https://traycer.ai</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Traycer</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Traycer
+Description: Open-source desktop app that runs 22 coding agents and model providers in parallel from one shared plan.
+Website: https://traycer.ai
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Traycer<br/>Description: Open-source desktop app that runs 22 coding agents and model providers in parallel from one shared plan.<br/>Website: https://traycer.ai<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Wavefunction</title>
+      <link>https://www.wavefunction.si</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Wavefunction</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Wavefunction
+Description: Open-source desktop coding agent that runs parallel chats on local models, your own API keys, or a ChatGPT sign-in.
+Website: https://www.wavefunction.si
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Wavefunction<br/>Description: Open-source desktop coding agent that runs parallel chats on local models, your own API keys, or a ChatGPT sign-in.<br/>Website: https://www.wavefunction.si<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>AGASTHY</title>
+      <link>https://github.com/HMAKT99/Agasthy</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:AGASTHY</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: AGASTHY
+Description: Open-source app that maps your repos, runtimes, packages and AI coding agents into one knowledge graph, with token usage, impact analysis and safe disk cleanup.
+Open Source: https://github.com/HMAKT99/Agasthy
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: AGASTHY<br/>Description: Open-source app that maps your repos, runtimes, packages and AI coding agents into one knowledge graph, with token usage, impact analysis and safe disk cleanup.<br/>Open Source: https://github.com/HMAKT99/Agasthy<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Agent Monitor</title>
+      <link>https://github.com/paveler/agent-monitor</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Agent Monitor</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: Agent Monitor
+Description: Open-source desktop widgets and menu bar app that show which Claude Code and Codex sessions are waiting on you, open them on click, and track usage limits.
+Open Source: https://github.com/paveler/agent-monitor
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: Agent Monitor<br/>Description: Open-source desktop widgets and menu bar app that show which Claude Code and Codex sessions are waiting on you, open them on click, and track usage limits.<br/>Open Source: https://github.com/paveler/agent-monitor<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>arowser</title>
+      <link>https://github.com/HankMonster/arowser</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:arowser</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: arowser
+Description: Agent-programmable borderless web windows for macOS, driven by a CLI designed for coding agents.
+Open Source: https://github.com/HankMonster/arowser
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: arowser<br/>Description: Agent-programmable borderless web windows for macOS, driven by a CLI designed for coding agents.<br/>Open Source: https://github.com/HankMonster/arowser<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Breaker</title>
+      <link>https://github.com/wata/Breaker</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Breaker</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: Breaker
+Description: Watches the launchd jobs, cron jobs, Folder Actions, and SwiftBar plugins you set up yourself and notifies you when one breaks.
+Open Source: https://github.com/wata/Breaker
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: Breaker<br/>Description: Watches the launchd jobs, cron jobs, Folder Actions, and SwiftBar plugins you set up yourself and notifies you when one breaks.<br/>Open Source: https://github.com/wata/Breaker<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>ContextRing</title>
+      <link>https://github.com/vladsboev-web/ContextRing</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:ContextRing</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: ContextRing
+Description: Native macOS floating context ring and menu bar token monitor for Google Antigravity 2.0, with local context breakdown and 24h/7d stats.
+Open Source: https://github.com/vladsboev-web/ContextRing
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: ContextRing<br/>Description: Native macOS floating context ring and menu bar token monitor for Google Antigravity 2.0, with local context breakdown and 24h/7d stats.<br/>Open Source: https://github.com/vladsboev-web/ContextRing<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Eleven</title>
+      <link>https://github.com/Zfinix/eleven</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Eleven</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: Eleven
+Description: Open-source reverse-engineering app where coding agents read, rename and patch binaries, Android apps and GPU kernels alongside you.
+Open Source: https://github.com/Zfinix/eleven
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: Eleven<br/>Description: Open-source reverse-engineering app where coding agents read, rename and patch binaries, Android apps and GPU kernels alongside you.<br/>Open Source: https://github.com/Zfinix/eleven<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>mirroir-mcp</title>
+      <link>https://mirroir.dev</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:mirroir-mcp</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: mirroir-mcp
+Description: Open-source MCP server and CLI that lets AI agents see, tap, swipe and type on a real iPhone through iPhone Mirroring, without Developer Mode or Xcode.
+Website: https://mirroir.dev
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: mirroir-mcp<br/>Description: Open-source MCP server and CLI that lets AI agents see, tap, swipe and type on a real iPhone through iPhone Mirroring, without Developer Mode or Xcode.<br/>Website: https://mirroir.dev<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>ServerHat</title>
+      <link>https://github.com/getguruhat/serverhat-macos</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:ServerHat</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: ServerHat
+Description: Free menu-bar app that runs your local dev servers. Claude Code and Codex can start, stop and read logs through its MCP server and local API, with your approval.
+Open Source: https://github.com/getguruhat/serverhat-macos
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: ServerHat<br/>Description: Free menu-bar app that runs your local dev servers. Claude Code and Codex can start, stop and read logs through its MCP server and local API, with your approval.<br/>Open Source: https://github.com/getguruhat/serverhat-macos<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>SpawnSweep</title>
+      <link>https://github.com/samirmaikap/spawnsweep</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:SpawnSweep</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: SpawnSweep
+Description: Menu bar app that shows the dev servers, simulators and build data AI coding agents leave running, and cleans up with a preview first.
+Open Source: https://github.com/samirmaikap/spawnsweep
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: SpawnSweep<br/>Description: Menu bar app that shows the dev servers, simulators and build data AI coding agents leave running, and cleans up with a preview first.<br/>Open Source: https://github.com/samirmaikap/spawnsweep<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>tapflow</title>
+      <link>https://tapflow.dev</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:tapflow</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: tapflow
+Description: Self-hosted tool for testing iOS simulators and Android emulators from the browser, on Macs your team already owns.
+Website: https://tapflow.dev
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: tapflow<br/>Description: Self-hosted tool for testing iOS simulators and Android emulators from the browser, on Macs your team already owns.<br/>Website: https://tapflow.dev<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>CurlGo</title>
+      <link>https://curlgo.echovic.com/en/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:CurlGo</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / API Development and Analysis</category>
+      <description>Category: Developer Tools / API Development and Analysis
+App: CurlGo
+Description: Open-source API client for HTTP, SSE and WebSocket that keeps workspaces on your Mac and imports curl, Postman and Bruno collections.
+Website: https://curlgo.echovic.com/en/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / API Development and Analysis<br/>App: CurlGo<br/>Description: Open-source API client for HTTP, SSE and WebSocket that keeps workspaces on your Mac and imports curl, Postman and Bruno collections.<br/>Website: https://curlgo.echovic.com/en/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Optics Framework</title>
+      <link>https://optics-framework.org/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Optics Framework</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / API Development and Analysis</category>
+      <description>Category: Developer Tools / API Development and Analysis
+App: Optics Framework
+Description: Open-source UI test automation for Android, iOS, web and smart TV apps, with tests written as CSV or YAML steps.
+Website: https://optics-framework.org/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / API Development and Analysis<br/>App: Optics Framework<br/>Description: Open-source UI test automation for Android, iOS, web and smart TV apps, with tests written as CSV or YAML steps.<br/>Website: https://optics-framework.org/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>MyPack</title>
+      <link>https://mypack.pages.dev</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:MyPack</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Frameworks For Hybrid Applications</category>
+      <description>Category: Developer Tools / Frameworks For Hybrid Applications
+App: MyPack
+Description: Turn websites into desktop apps for macOS, Windows, and Linux.
+Website: https://mypack.pages.dev
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Frameworks For Hybrid Applications<br/>App: MyPack<br/>Description: Turn websites into desktop apps for macOS, Windows, and Linux.<br/>Website: https://mypack.pages.dev<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>GitOS</title>
+      <link>https://gitos.angelsaikia.com/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:GitOS</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Version Control</category>
+      <description>Category: Developer Tools / Version Control
+App: GitOS
+Description: Git client that automatically picks the right GitHub account for every repository.
+Website: https://gitos.angelsaikia.com/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: GitOS<br/>Description: Git client that automatically picks the right GitHub account for every repository.<br/>Website: https://gitos.angelsaikia.com/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>PullBull</title>
+      <link>https://github.com/rustycamper/pullbull</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:PullBull</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Version Control</category>
+      <description>Category: Developer Tools / Version Control
+App: PullBull
+Description: GitHub pull requests, issues and Projects boards in the menu bar.
+Open Source: https://github.com/rustycamper/pullbull
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: PullBull<br/>Description: GitHub pull requests, issues and Projects boards in the menu bar.<br/>Open Source: https://github.com/rustycamper/pullbull<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>ContainerDesk</title>
+      <link>https://github.com/MacHatter1/ContainerDesk</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:ContainerDesk</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Virtualization</category>
+      <description>Category: Developer Tools / Virtualization
+App: ContainerDesk
+Description: Native SwiftUI workspace for Apple&apos;s container runtime, with live resource monitoring and an integrated terminal.
+Open Source: https://github.com/MacHatter1/ContainerDesk
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Virtualization<br/>App: ContainerDesk<br/>Description: Native SwiftUI workspace for Apple&apos;s container runtime, with live resource monitoring and an integrated terminal.<br/>Open Source: https://github.com/MacHatter1/ContainerDesk<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Hangar</title>
+      <link>https://hangar.bot</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Hangar</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Virtualization</category>
+      <description>Category: Developer Tools / Virtualization
+App: Hangar
+Description: Runs AI coding agents in macOS, Linux or Windows virtual machines, with allow-listed network access and snapshots.
+Website: https://hangar.bot
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Virtualization<br/>App: Hangar<br/>Description: Runs AI coding agents in macOS, Linux or Windows virtual machines, with allow-listed network access and snapshots.<br/>Website: https://hangar.bot<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Inquiline</title>
+      <link>https://github.com/inquiline-app/inquiline</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Inquiline</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Virtualization</category>
+      <description>Category: Developer Tools / Virtualization
+App: Inquiline
+Description: Runs real Android 15 on Apple Silicon and turns each Android app into its own Mac app, with Gemini over any app, Android widgets on the desktop and per-app ad blocking.
+Open Source: https://github.com/inquiline-app/inquiline
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Virtualization<br/>App: Inquiline<br/>Description: Runs real Android 15 on Apple Silicon and turns each Android app into its own Mac app, with Gemini over any app, Android widgets on the desktop and per-app ad blocking.<br/>Open Source: https://github.com/inquiline-app/inquiline<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>Mac Android Subsystem</title>
+      <link>https://harkhowalia-1.github.io/MacSubsystemForAndroid/</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:Mac Android Subsystem</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Virtualization</category>
+      <description>Category: Developer Tools / Virtualization
+App: Mac Android Subsystem
+Description: Run Android apps on Apple Silicon, each in its own Mac window with its own Dock icon.
+Website: https://harkhowalia-1.github.io/MacSubsystemForAndroid/
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Virtualization<br/>App: Mac Android Subsystem<br/>Description: Run Android apps on Apple Silicon, each in its own Mac window with its own Dock icon.<br/>Website: https://harkhowalia-1.github.io/MacSubsystemForAndroid/<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>DBine</title>
+      <link>https://dbine.com</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:DBine</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Developer Tools / Databases</category>
+      <description>Category: Developer Tools / Databases
+App: DBine
+Description: Open-source database manager for 130+ SQL and NoSQL databases and cloud services, with notebooks, schema and data compare, and an MCP server.
+Website: https://dbine.com
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Databases<br/>App: DBine<br/>Description: Open-source database manager for 130+ SQL and NoSQL databases and cloud services, with notebooks, schema and data compare, and an MCP server.<br/>Website: https://dbine.com<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+    <item>
+      <title>ClaudeTTY</title>
+      <link>https://github.com/aqilc/ClaudeTTY</link>
+      <guid isPermaLink="false">ce986765ed421e03d19d53697579637baa474242:ClaudeTTY</guid>
+      <pubDate>Thu, 26 Nov 2026 13:17:09 GMT</pubDate>
+      <category>Terminal Apps</category>
+      <description>Category: Terminal Apps
+App: ClaudeTTY
+Description: Native macOS terminal for running lots of Claude Code at once, where every tab keeps running after the app quits.
+Open Source: https://github.com/aqilc/ClaudeTTY
+Commit: Add Wallrus under General Tools
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242</description>
+      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: ClaudeTTY<br/>Description: Native macOS terminal for running lots of Claude Code at once, where every tab keeps running after the app quits.<br/>Open Source: https://github.com/aqilc/ClaudeTTY<br/>Commit: Add Wallrus under General Tools<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce986765ed421e03d19d53697579637baa474242]]></content:encoded>
+    </item>
+  </channel>
+</rss>
